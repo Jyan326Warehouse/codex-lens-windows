@@ -1,0 +1,20 @@
+{
+  "name": "lens-local",
+  "interface": {
+    "displayName": "Lens · 本地插件"
+  },
+  "plugins": [
+    {
+      "name": "codex-lens",
+      "source": {
+        "source": "local",
+        "path": "./plugins/codex-lens"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

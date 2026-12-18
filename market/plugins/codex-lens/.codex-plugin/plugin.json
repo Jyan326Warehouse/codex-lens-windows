@@ -1,0 +1,29 @@
+{
+  "name": "codex-lens",
+  "version": "1.0.0",
+  "description": "Windows 本地 Codex 工具栏，显示上下文、推理速度、会话用量和剩余额度。",
+  "author": {
+    "name": "Jyan326Warehouse"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Codex Lens",
+    "shortDescription": "输入框额度光带、上下文和生成速度",
+    "longDescription": "通过本机 Lens 组件自动把用量控件放在 Windows 桌面客户端的输入栏空白处。点击打开统计、请求明细、工具调用、会话库和本地标签。",
+    "category": "Productivity",
+    "capabilities": [
+      "Local",
+      "Read",
+      "Interactive"
+    ],
+    "brandColor": "#28AC91",
+    "defaultPrompt": [
+      "打开 Codex Lens",
+      "查看本次会话用量",
+      "找回 Codex Lens 输入框按钮"
+    ],
+    "developerName": "Jyan326Warehouse"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/Jyan326Warehouse/codex-lens-windows"
+}
